@@ -69,41 +69,6 @@
       "email": "armen@example.com",
       "age": 28,
       "city": "Vanadzor"
-    },
-    {
-      "name": "ddd55",
-      "email": "hayk@example.co",
-      "age": "30",
-      "city": "sdd",
-      "id": "KEz7hN0B0i4"
-    },
-    {
-      "name": "test",
-      "email": "test@test.com",
-      "age": "19",
-      "city": "yerevan",
-      "id": "TEbBYpUbTsA"
-    },
-    {
-      "name": "dcs",
-      "email": "fserf@sdrfvgdre.fddf",
-      "age": "48",
-      "city": "yerevan",
-      "id": "1KN0y7PLyto"
-    },
-    {
-      "name": "my name",
-      "email": "test@example.com",
-      "age": "18",
-      "city": "yerevan",
-      "id": "CqUzdAqQaN0"
-    },
-    {
-      "name": "name",
-      "email": "test@example.co",
-      "age": "18",
-      "city": "london",
-      "id": "-Bg8UtuvepM"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
