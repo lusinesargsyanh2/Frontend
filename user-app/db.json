@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Anna Petrosyan",
+      "email": "anna@example.com",
+      "age": 24,
+      "city": "Yerevan"
+    },
+    {
+      "id": "2",
+      "name": "David Hakobyan",
+      "email": "david@example.com",
+      "age": 31,
+      "city": "Gyumri"
+    },
+    {
+      "id": "3",
+      "name": "Mariam Sargsyan",
+      "email": "mariam@example.com",
+      "age": 27,
+      "city": "Vanadzor"
+    },
+    {
+      "id": "4",
+      "name": "Aram Grigoryan",
+      "email": "aram@example.com",
+      "age": 35,
+      "city": "Yerevan"
+    },
+    {
+      "id": "5",
+      "name": "Lilit Avetisyan",
+      "email": "lilit@example.com",
+      "age": 22,
+      "city": "Dilijan"
+    },
+    {
+      "id": "6",
+      "name": "Tigran Harutyunyan",
+      "email": "tigran@example.com",
+      "age": 29,
+      "city": "Abovyan"
+    },
+    {
+      "id": "7",
+      "name": "Nare Mkrtchyan",
+      "email": "nare@example.com",
+      "age": 26,
+      "city": "Gyumri"
+    },
+    {
+      "id": "8",
+      "name": "Hayk Vardanyan",
+      "email": "hayk@example.com",
+      "age": 40,
+      "city": "Yerevan"
+    },
+    {
+      "id": "9",
+      "name": "Sona Karapetyan",
+      "email": "sona@example.com",
+      "age": 33,
+      "city": "Sevan"
+    },
+    {
+      "id": "10",
+      "name": "Armen Poghosyan",
+      "email": "armen@example.com",
+      "age": 28,
+      "city": "Vanadzor"
+    },
+    {
+      "name": "ddd55",
+      "email": "hayk@example.co",
+      "age": "30",
+      "city": "sdd",
+      "id": "KEz7hN0B0i4"
+    },
+    {
+      "name": "test",
+      "email": "test@test.com",
+      "age": "19",
+      "city": "yerevan",
+      "id": "TEbBYpUbTsA"
+    },
+    {
+      "name": "dcs",
+      "email": "fserf@sdrfvgdre.fddf",
+      "age": "48",
+      "city": "yerevan",
+      "id": "1KN0y7PLyto"
+    },
+    {
+      "name": "my name",
+      "email": "test@example.com",
+      "age": "18",
+      "city": "yerevan",
+      "id": "CqUzdAqQaN0"
+    },
+    {
+      "name": "name",
+      "email": "test@example.co",
+      "age": "18",
+      "city": "london",
+      "id": "-Bg8UtuvepM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
