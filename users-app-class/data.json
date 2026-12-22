@@ -1,0 +1,77 @@
+{
+  "employees": [
+    {
+      "id": "101",
+      "name": "John",
+      "surname": "Smith",
+      "salary": 400000
+    },
+    {
+      "id": "103",
+      "name": "Michael",
+      "surname": "Brown",
+      "salary": 550000
+    },
+    {
+      "id": "104",
+      "name": "Emily",
+      "surname": "Johnson",
+      "salary": 620000
+    },
+    {
+      "id": "105",
+      "name": "David",
+      "surname": "Wilson",
+      "salary": 480000
+    },
+    {
+      "id": "106",
+      "name": "Anna",
+      "surname": "Taylor",
+      "salary": 750000
+    },
+    {
+      "id": "107",
+      "name": "James",
+      "surname": "Miller",
+      "salary": 390000
+    },
+    {
+      "id": "108",
+      "name": "Olivia",
+      "surname": "Davis",
+      "salary": 830000
+    },
+    {
+      "id": "109",
+      "name": "Daniel",
+      "surname": "Clark",
+      "salary": 510000
+    },
+    {
+      "name": "Tigran",
+      "surname": "Sahakyan",
+      "salary": 500000,
+      "id": "HGn4xaQ7pQI"
+    },
+    {
+      "name": "Sara",
+      "surname": "Hakobyan",
+      "salary": 670000,
+      "id": "SbhRIkFzXyc"
+    },
+    {
+      "name": "Tigranuhi",
+      "surname": "Smith",
+      "salary": 1200000,
+      "id": "X4RejTOiaxY"
+    },
+    {
+      "name": "Armenak",
+      "surname": "Sahakyan",
+      "salary": 540000,
+      "id": "9AuMJOmhfg8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
