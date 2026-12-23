@@ -1,7 +1,4 @@
-import { useForm } from "react-hook-form";
 import Modal from "react-modal";
-import type { User } from "../helpers/types";
-import { useEffect } from "react";
 import { Http } from "../helpers/api";
 
 type Props = {
