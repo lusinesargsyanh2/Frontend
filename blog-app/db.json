@@ -1,0 +1,50 @@
+{
+  "posts": [
+    {
+      "id": "p1",
+      "title": "My first post",
+      "content": "Hello! This is my first post."
+    },
+    {
+      "id": "p2",
+      "title": "Learning React",
+      "content": "I learned how routing works."
+    },
+    {
+      "title": "my new post",
+      "content": "additional info",
+      "id": "krYfodUoihI"
+    },
+    {
+      "title": "new post 2",
+      "content": "content of post",
+      "id": "itsot8rpfmM"
+    },
+    {
+      "title": "test",
+      "content": "post info",
+      "id": "MItw7x6_Kko"
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "postId": "p1",
+      "username": "Ani",
+      "comment": "Great start!"
+    },
+    {
+      "postId": "p1",
+      "username": "new name",
+      "comment": "comment for this post",
+      "id": "Yz8U-fjyCKU"
+    },
+    {
+      "postId": "p2",
+      "username": "James",
+      "comment": "test comment",
+      "id": "QsFJYYRG19s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
